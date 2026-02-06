@@ -5,9 +5,9 @@ The analysis includes time-based sales trends, customer type comparison (Member 
 
 Overall, this dashboard helps stakeholders understand sales patterns, customer preferences, and product performance, making it a valuable tool for data-driven retail analysis.
 
-#Dataset used:
+##Dataset used:
 <a href="https://github.com/poojapatel0902/Supermarket-Sale-Analysis-Dashboard/blob/main/1000-Supermarket-Sales.xlsx">Dataset</a>
 
-#Dashboard:
+##Dashboard:
 <img width="1288" height="720" alt="Screenshot 2026-02-06 141534" src="https://github.com/user-attachments/assets/1bf70d1f-d89d-46fa-8b69-5f7c4aa23d3d" />
 
