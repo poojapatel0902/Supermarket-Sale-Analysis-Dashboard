@@ -4,4 +4,7 @@ This project presents an interactive Supermarket Sales Analysis Dashboard design
 The analysis includes time-based sales trends, customer type comparison (Member vs Normal), payment method distribution, gender-wise sales, product line performance, and rating analysis. Filters for Product Line and Branch allow users to drill down into specific segments for deeper insights.
 
 Overall, this dashboard helps stakeholders understand sales patterns, customer preferences, and product performance, making it a valuable tool for data-driven retail analysis.
-<img width="1305" height="708" alt="supermarket sale analysis" src="https://github.com/user-attachments/assets/ada48b41-b018-4a4c-b793-9372f5f6b0ca" />
+
+Dashboard:
+<img width="1288" height="720" alt="Screenshot 2026-02-06 141534" src="https://github.com/user-attachments/assets/1bf70d1f-d89d-46fa-8b69-5f7c4aa23d3d" />
+
